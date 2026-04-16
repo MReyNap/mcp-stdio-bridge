@@ -1,0 +1,29 @@
+{
+  "name": "@hubforexperts/mcp-stdio-bridge",
+  "version": "1.0.0",
+  "description": "STDIO bridge for remote MCP servers - connects Claude Desktop to mcp.hubforexperts.de",
+  "main": "index.js",
+  "bin": {
+    "mcp-bridge": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "anthropic",
+    "stdio",
+    "bridge"
+  ],
+  "author": "Hub for Experts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MReyNap/mcp-stdio-bridge"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
